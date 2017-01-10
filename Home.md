@@ -1,7 +1,7 @@
 #xoly
 ##overview
 
-This core code was gleaned from []()
+This core code was gleaned from [Lafougere](https://github.com/Lafougere/node-cfml)
 
 
 `parse(str, line, path, evalVars)`
