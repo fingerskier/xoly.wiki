@@ -13,15 +13,19 @@ The required file doesn't have to match at this time - but it will later (issue 
 A custom-tag handler may export an object similar to this:
 ```
 {
-  afterBody(tag, str, buf, parse) {
-
-  }
-  ,
-  afterEnd(tag, str, buf) {
+  afterBegin(tag, str, buf) {
     buf.push(tag)
   }
   ,
-  hasBody: BOOL
+  afterBody(tag, str, buf, parse) {
+    buf.push(tag)
+  }
+  ,
+  afterEnd(tag, str, buf, parseFile) {
+    buf.push(tag)
+  }
+  ,
+  hasBody: BOOL  // controls whether the tag's innards are processed _or not_
   ,
   render(tag, vars, renderFn) {
     return STRING
