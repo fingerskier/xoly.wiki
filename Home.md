@@ -5,13 +5,13 @@ This core code was gleaned from [Lafougere](https://github.com/Lafougere/node-cf
 
 
 ###**The High Level**
-`parse(str, line, path, evalVars)`
+`xoly.parse(str, line, path, evalVars)`
 
-`parseFile(path)`
+`xoly.parseFile(path)`
 
-`renderFile(path, vars, callback)`
+`xoly.renderFile(path, vars, callback)`
 
-`renderString(str, vars)`
+`xoly.renderString(str, vars)`
 
 `vars` is an object passed into the renderer for state storage
 
