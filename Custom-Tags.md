@@ -41,8 +41,7 @@ tag = {
   attributes: {}
 }
 ```
-The `tag` object contains the state of this tag.
-You're free to populate it as you see fit but those properties listed above will be handled by the engine
+  The `tag` object contains the state of this tag and is local to this tag.  Those properties listed above will be handled by the engine.
 
 `str`
 
